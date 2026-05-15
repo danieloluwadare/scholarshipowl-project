@@ -1,0 +1,28 @@
+{
+  "name": "scholarshipowl-readiness-dashboard",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Admissions readiness dashboard (Express + SQLite API, Nuxt 3 + Tailwind UI)",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -n api,web -c blue,green \"npm -w @app/api run dev\" \"npm -w @app/web run dev\"",
+    "dev:api": "npm -w @app/api run dev",
+    "dev:web": "npm -w @app/web run dev",
+    "build": "npm -w @app/api run build && npm -w @app/web run build",
+    "test": "npm -w @app/api test && npm -w @app/web test",
+    "test:api": "npm -w @app/api test",
+    "test:api:unit": "npm -w @app/api run test:unit",
+    "test:web": "npm -w @app/web test",
+    "lint": "npm -w @app/api run lint --if-present && npm -w @app/web run lint --if-present"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1",
+    "typescript": "^5.6.2"
+  },
+  "engines": {
+    "node": ">=20.12"
+  }
+}

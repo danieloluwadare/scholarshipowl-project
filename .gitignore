@@ -1,0 +1,27 @@
+node_modules
+dist
+.output
+.nuxt
+.cache
+.DS_Store
+*.log
+coverage
+playwright-report
+test-results
+
+# SQLite data
+apps/api/data/*.db
+apps/api/data/*.db-journal
+apps/api/data/*.db-shm
+apps/api/data/*.db-wal
+
+# Stray emit next to sources (do not commit)
+apps/api/tests/**/*.js
+apps/api/tests/**/*.d.ts
+packages/shared/src/*.js
+packages/shared/src/*.d.ts
+
+# env
+.env
+.env.*
+!.env.example
